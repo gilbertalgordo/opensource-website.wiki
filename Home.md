@@ -6,3 +6,5 @@ https://gist.github.com/gilbertalgordo
 [![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/opensource-website/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/opensource-website/actions/workflows/msvc.yml)
 
 [![pages-build-deployment](https://github.com/gilbertalgordo/opensource-website/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/opensource-website/actions/workflows/pages/pages-build-deployment)
+
+[![Update data](https://github.com/gilbertalgordo/opensource-website/actions/workflows/update-data.yml/badge.svg)](https://github.com/gilbertalgordo/opensource-website/actions/workflows/update-data.yml)
