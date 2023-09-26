@@ -7,5 +7,5 @@ https://gist.github.com/gilbertalgordo
 
 [![pages-build-deployment](https://github.com/gilbertalgordo/opensource-website/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/opensource-website/actions/workflows/pages/pages-build-deployment)
 
-[![Build and Deploy to GKE](https://github.com/gilbertalgordo/opensource-website/actions/workflows/google.yml/badge.svg)](https://github.com/gilbertalgordo/opensource-website/actions/workflows/google.yml
+[![Build and Deploy to GKE](https://github.com/gilbertalgordo/opensource-website/actions/workflows/google.yml/badge.svg)](https://github.com/gilbertalgordo/opensource-website/actions/workflows/google.yml)
 
